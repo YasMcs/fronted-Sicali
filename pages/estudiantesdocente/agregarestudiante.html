@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agregar estudiantes</title>
+    <link rel="stylesheet" href="../../css/agregarestudiante.css">
+    <link rel="stylesheet" href="../../css/navbar.css">
+    <link rel="stylesheet" href="../../css/modalactualizar.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="left-section">
+            <h1 class="logo">SICALI</h1>
+        </div>
+        <div class="user-info">
+            <div class="text-info">
+                <div class="role">Docente</div>
+                <div class="name">Jorge Luis Omalley Pinacho</div>
+            </div>
+            <div class="avatar"><img src="../../img/nino.png" alt=""></div>
+        </div>
+    </header>
+    
+    <nav class="sidebar" id="sidebar">
+        <ul class="menu-list">
+            <li><span class="icon"> <img class="icon" src="../../icons/estudiante.svg" alt=""></span><span class="text">Estudiantes</span></li>
+            <li><a href="../asistencia/asistencia.html"><span class="icon"> <img class="icon" src="../../icons/asistencia.svg" alt=""></span><span class="text">Asistencias</span></a></li>
+            <li><a href="../calificaciones/calificaciones.html"><span class="icon"> <img class="icon" src="../../icons/calificaciones.svg" alt=""></span><span class="text">Calificaciones</span></a></li>
+            <li><a href="../estadisticas/estadisticasdocente.html"><span class="icon"> <img class="icon" src="../../icons/estadisticas.svg" alt=""></span><span class="text">Estadísticas</span></a></li>
+        </ul>
+    </nav>
+    
+
+    <main class="content" id="content">
+    <button type="button" class="back-link" aria-label="Volver atrás">
+        <span class="icon"><img src="../../icons/atrass.svg" alt="Flecha atrás" /> </span>
+        <span class="text">Atrás</span>
+    </button>
+
+    <section class="agregar-estudiante">
+  <h2>Agregar Estudiante</h2>
+  
+  <div class="form-contenedor">
+    <div class="form-columna">
+      <h3>Estudiante</h3>
+
+      <div class="form-group">
+        <label>Nombre:</label>
+        <input type="text" placeholder="">
+      </div>
+
+      <div class="form-group">
+        <label>Apellido Paterno:</label>
+        <input type="text" placeholder="">
+      </div>
+
+      <div class="form-group">
+        <label>Apellido Materno:</label>
+        <input type="text" placeholder="">
+      </div>
+
+      <div class="form-group">
+        <label>Grupo:</label>
+        <select>
+          <option>Seleccionar</option>
+          <option>Primero A</option>
+          <option>segundo A</option>
+          <option> Tercero A</option>
+          <option>Cuarto A</option>
+          <option>Quinto A</option>
+          <option>Sexto A</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Curp:</label>
+        <input type="text"  placeholder="">
+      </div>
+
+      <div class="form-group">
+        <label>Sexo:</label>
+        <select>
+          <option>Seleccionar</option>
+          <option>Femenino</option>
+          <option>Masculino</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Fecha de Nacimiento:</label>
+        <input type="date"  placeholder="DD/MM/AAAA">
+      </div>
+    </div>
+
+    <div class="form-columna">
+      <h3>Tutor</h3>
+
+      <div class="form-group">
+        <label>Nombre:</label>
+        <input type="text"  placeholder="">
+      </div>
+
+      <div class="form-group">
+        <label>Apellido Paterno:</label>
+        <input type="text"  placeholder="">
+      </div>
+
+      <div class="form-group">
+        <label>Apellido Materno:</label>
+        <input type="text"  placeholder="">
+      </div>
+
+      <div class="form-group">
+        <label>Parentesco:</label>
+        <input type="text"  placeholder="">
+      </div>
+
+      <div class="form-group">
+        <label>Sexo:</label>
+        <select>
+          <option>Seleccionar</option>
+          <option>Femenino</option>
+          <option>Masculino</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Fecha de Nacimiento:</label>
+        <input type="date" placeholder="DD/MM/AAAA">
+      </div>
+    </div>
+  </div>
+
+  <div class="boton-agregar">
+    <button type="button" onclick="showModal()">
+      <img src="../../icons/agregar.svg" class="btn-icon" alt="Agregar">
+      Agregar
+    </button>
+  </div>
+</section>
+
+<div id="modal-overlay" class="modal-overlay">
+    <div class="modal">
+        <img src="../../icons/successverde.svg" alt="success" class="modal-icon success-icon">
+        <h3>Agregado Correctamente</h3>
+        <p>Este registro se guardo en el sistema</p>
+        <div class="modal-buttons">
+            <button class="guardar" onclick="closeModal()">Aceptar</button>
+        </div>
+    </div>
+</div>
+
+<script>
+function showModal() {
+    document.getElementById('modal-overlay').style.display = 'flex';
+}
+
+function closeModal() {
+    document.getElementById('modal-overlay').style.display = 'none';
+}
+
+document.querySelector(".back-link").addEventListener("click", function () {
+    window.history.back();
+    });
+    
+</script>
+</main>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

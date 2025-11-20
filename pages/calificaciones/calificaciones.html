@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calificaciones Docente</title>
+    <link rel="stylesheet" href="../../css/calificaciones.css">
+    <link rel="stylesheet" href="../../css/navbar.css">
+    <link rel="stylesheet" href="../../css/modalactualizar.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="left-section">
+            <h1 class="logo">SICALI</h1>
+        </div>
+        <div class="user-info">
+            <div class="text-info">
+                <div class="role">Docente</div>
+                <div class="name">Jorge Luis Omalley Pinacho</div>
+            </div>
+            <div class="avatar"><img src="../../img/nino.png" alt=""></div>
+        </div>
+    </header>
+    
+    <nav class="sidebar" id="sidebar">
+        <ul class="menu-list">
+            <li><a href="../estudiantesdocente/estudiante.html"><span class="icon"> <img class="icon" src="../../icons/estudiante.svg" alt=""></span><span class="text">Estudiantes</span></a></li>
+            <li><a href="../asistencia/asistencia.html"><span class="icon"> <img class="icon" src="../../icons/asistencia.svg" alt=""></span><span class="text">Asistencias</span></a></li>
+            <li><span class="icon"> <img class="icon" src="../../icons/calificaciones.svg" alt=""></span><span class="text">Calificaciones</span></li>
+            <li><a href="../estadisticas/estadisticasdocente.html"><span class="icon"> <img class="icon" src="../../icons/estadisticas.svg" alt=""></span><span class="text">Estadísticas</span></a></li>
+        </ul>
+    </nav>
+
+    <main class="content" id="content">
+        <section class="calificaciones-section">
+        <h1 class="titulo">Calificaciones</h1>
+        <h2 class="grupo">Grupo :Primero "A"</h2>
+        
+        <div class="container">
+
+            <div class="acciones-superiores">
+                <div class="select-section">
+                    <label>Asignatura</label>
+
+                    <div class="select-asignatura">
+                        <select>
+                            <option>seleccionar</option>
+                            <option>LENGUAJES</option>
+                            <option>Saberes y pensamiento cientifico</option>
+                            <option>Etica, naturaleza y sociedades</option>
+                        </select>
+                        <img src="../../icons/seleccionar.svg" alt="Desplegar" class="icono-select">
+                    </div>
+                </div>
+                <div class="agregar">
+                    <button class="btn-editar" onclick="showModal()">
+                    <img src="../../icons/guardar.svg" alt="Icono agregar" class="icono-agregar"/>
+                        Guardar
+                    </button>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Nombre</th>
+                            <th>Periodo 1</th>
+                            <th>Periodo 2</th>
+                            <th>Periodo 3</th>
+                            <th>Final</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr><td>1</td><td>William Esau Díaz Díaz</td>
+                            <td><input type="number" value="8.5"></td>
+                            <td><input type="number" value="8.6"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>2</td><td>Mauricio Yoel Díaz Girón</td>
+                            <td><input type="number" value="9.2"></td>
+                            <td><input type="number" value="9.3"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>3</td><td>Rosa Belizamina Díaz Luna</td>
+                            <td><input type="number" value="7.8"></td>
+                            <td><input type="number" value="8.1"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>4</td><td>Eliel Isai Díaz Sánchez</td>
+                            <td><input type="number" value="8.9"></td>
+                            <td><input type="number" value="9.0"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>5</td><td>Dalia Nahomi Escalante Hernández</td>
+                            <td><input type="number" value="9.0"></td>
+                            <td><input type="number" value="9.2"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>6</td><td>Julian Adriell Girón López</td>
+                            <td><input type="number" value="7.5"></td>
+                            <td><input type="number" value="7.8"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>7</td><td>Luisa Fernanda Girón López</td>
+                            <td><input type="number" value="8.7"></td>
+                            <td><input type="number" value="8.9"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>8</td><td>Evelyn Hayde Girón Méndez</td>
+                            <td><input type="number" value="9.1"></td>
+                            <td><input type="number" value="9.0"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>9</td><td>Gilberto Girón Méndez</td>
+                            <td><input type="number" value="8.0"></td>
+                            <td><input type="number" value="8.2"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>10</td><td>Melissa Isabel López Girón</td>
+                            <td><input type="number" value="7.9"></td>
+                            <td><input type="number" value="8.0"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>11</td><td>Sarai López Morales</td>
+                            <td><input type="number" value="9.3"></td>
+                            <td><input type="number" value="9.4"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>12</td><td>Rodrigo Miguel Luna Díaz</td>
+                            <td><input type="number" value="8.6"></td>
+                            <td><input type="number" value="8.7"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>13</td><td>Briana Lineth Mejía Girón</td>
+                            <td><input type="number" value="7.7"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>14</td><td>Jeremías Méndez Díaz</td>
+                            <td><input type="number" value="9.4"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>15</td><td>José Rodrigo Méndez Girón</td>
+                            <td><input type="number" value="8.3"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>16</td><td>Adonahi Natanael Pérez Hernández</td>
+                            <td><input type="number" value="7.6"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>17</td><td>Axel Pérez López</td>
+                            <td><input type="number" value="8.8"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>18</td><td>Alan Gamaliel Sánchez Gómez</td>
+                            <td><input type="number" value="9.5"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                        <tr><td>19</td><td>Reyna Yaquelin Vázquez Guzmán</td>
+                            <td><input type="number" value="8.1"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                            <td><input type="number" value="0"></td>
+                        </tr>
+
+                    </tbody>
+                </table>
+
+            </div>
+
+        </div>
+        </section>
+
+<div id="modal-overlay" class="modal-overlay">
+   <div class="modal">
+       <img src="../../icons/info.svg" alt="info" class="modal-icon">
+       <h3>¿Desea Actualizarlo?</h3>
+       <p>Los datos actuales serán reemplazados por la nueva información</p>
+       <div class="modal-buttons">
+           <button class="confirm" onclick="confirmSave()">Guardar</button>
+           <button class="cancel" onclick="closeModal()">Cancelar</button>
+       </div>
+   </div>
+</div>
+
+<div id="success-modal-overlay" class="modal-overlay">
+   <div class="modal">
+       <img src="../../icons/success.svg" alt="info" class="modal-icon">
+       <h3>Actualizado Correctamente</h3>
+       <p>Se actualizo la información existente</p>
+       <div class="modal-buttons">
+           <button class="confirm" onclick="closeSuccessModal()">Aceptar</button>
+       </div>
+   </div>
+</div>
+
+<script>
+function showModal() {
+   document.getElementById('modal-overlay').style.display = 'flex';
+}
+
+function closeModal() {
+   document.getElementById('modal-overlay').style.display = 'none';
+}
+
+function closeSuccessModal() {
+   document.getElementById('success-modal-overlay').style.display = 'none';
+}
+
+function confirmSave() {
+   closeModal();
+   document.getElementById('success-modal-overlay').style.display = 'flex';
+}
+</script>
+</main>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

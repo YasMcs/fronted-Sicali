@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estadistica Docente</title>
+    <link rel="stylesheet" href="../../css/estadisticadocente.css">
+    <link rel="stylesheet" href="../../css/navbar.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="left-section">
+            <h1 class="logo">SICALI</h1>
+        </div>
+        <div class="user-info">
+            <div class="text-info">
+                <div class="role">Docente</div>
+                <div class="name">Jorge Luis Omalley Pinacho</div>
+            </div>
+            <div class="avatar"><img src="../../img/nino.png" alt=""></div>
+        </div>
+    </header>
+    
+    <nav class="sidebar" id="sidebar">
+        <ul class="menu-list">
+            <li><a href="../estudiantes/estudiante.html"><span class="icon"> <img class="icon" src="../../icons/estudiante.svg" alt=""></span><span class="text">Estudiantes</span></a></li>
+            <li><a href="../asistencia/asistencia.html"><span class="icon"> <img class="icon" src="../../icons/asistencia.svg" alt=""></span><span class="text">Asistencias</span></a></li>
+            <li><a href="../calificaciones/calificaciones.html"><span class="icon"> <img class="icon" src="../../icons/calificaciones.svg" alt=""></span><span class="text">Calificaciones</span></a></li>
+            <li><span class="icon"> <img class="icon" src="../../icons/estadisticas.svg" alt=""></span><span class="text">Estadísticas</span></li>
+        </ul>
+    </nav>
+
+    <main class="content" id="content">
+    <section class="statistics-container">
+        <h1 class="statistics-title">Estadísticas</h1>
+        <div class="filters">
+            <div class="estudiante-info">
+                <div class="info-block">
+                    <label>Grupo:</label>
+                    <p>Primero "A"</p>
+                </div>
+
+                <div class="info-block">
+                    <label>Total De Estudiante</label>
+                    <p>19</p>
+                </div>
+            </div>
+            <div class="filter-group">
+                <label>Periodo</label>
+                <div class="periodo-select">
+                    <select>
+                        <option value="" selected>seleccionar</option>
+                        <option>Primero</option>
+                        <option>Segundo</option>
+                        <option>Tercero</option>
+                    </select>
+                    <img src="../../icons/seleccionar.svg" alt="Desplegar" class="icono-select">
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    
+  
+    
+    <div class="chart-container">
+        <div class="chart">
+            <div class="y-axis">
+                <span class="y-label">100</span>
+                <span class="y-label">80</span>
+                <span class="y-label">60</span>
+                <span class="y-label">40</span>
+                <span class="y-label">20</span>
+                <span class="y-label">0</span>
+            </div>
+            <div class="grid-lines">
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+            </div>
+            
+            <div class="bars">
+
+                <div class="bar-group">
+                    <div class="bar color-1" style="height: 180px;"></div>
+                    <div class="bar-label">  Multiples <br> Lenguajes</div>
+                </div>
+                <div class="bar-group">
+                    <div class="bar color-2" style="height: 150px;"></div>
+                    <div class="bar-label">Saberes y pensamiento científico</div>
+                </div>
+                <div class="bar-group">
+                    <div class="bar color-3" style="height: 140px;"></div>
+                    <div class="bar-label">Ética, naturaleza y sociedades</div>
+                </div>
+                <div class="bar-group">
+                    <div class="bar color-4" style="height: 200px;"></div>
+                    <div class="bar-label">De lo humano y lo comunitario</div>
+                </div>
+            </div>
+        </div>
+    </div>
+ </section>
+</main>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

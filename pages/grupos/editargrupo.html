@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editar Grupo</title>
+  <link rel="stylesheet" href="../../css/editardocente.css">
+  <link rel="stylesheet" href="../../css/navbar.css">
+  <link rel="stylesheet" href="../../css/estudiantesdegrupo.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="left-section">
+      <h1 class="logo">SICALI</h1>
+    </div>
+    <div class="user-info">
+      <div class="text-info">
+        <div class="role">Director</div>
+        <div class="name">Jorge Luis Omalley Pinacho</div>
+      </div>
+      <div class="avatar"><img src="../../img/nino.png" alt=""></div>
+    </div>
+  </header>
+
+    <nav class="sidebar" id="sidebar">
+        <ul class="menu-list">
+            <li><a href="../docentes/docente.html"><img class="icon" src="../../icons/docente.svg" alt=""><span class="text">Docentes</span></a></li>
+            <li><a href="../estudiantes/estudiante.html"><img class="icon" src="../../icons/estudiante.svg" alt=""><span class="text">Estudiantes</span></a></li>
+            <li class="active"><a href="../grupos/grupos.html"><img class="icon" src="../../icons/grupos.svg" alt=""><span class="text">Grupos</span></a></li>
+            <li><a href="../asignaturas/asignatura.html"><img class="icon" src="../../icons/asignatura.svg" alt=""><span class="text">Asignaturas</span></a></li>
+            <li><a href="../estadisticas/Estadisticadirector.html"><img class="icon" src="../../icons/estadisticas.svg" alt=""><span class="text">Estadísticas</span></a></li>
+        </ul>
+    </nav>
+
+  <main class="content">
+    <button type="button" class="back-link">
+      <span class="icon"><img src="../../icons/atrass.svg" alt="Flecha atrás" /></span>
+      <span class="text">Atrás</span>
+    </button>
+
+    <section class="editar-docente">
+      <h2>Grupo</h2>
+
+
+      <form class="form-docente">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nombre del Grupo:</label>
+            <input type="text" value="A" disabled>
+          </div>
+          <div class="form-group">
+            <label>Grado:</label>
+            <select disabled>
+              <option>Seleccionar</option>
+              <option selected>Primero</option>
+              <option>Segundo</option>
+              <option>Tercero</option>
+              <option>Cuarto</option>
+              <option>Quinto</option>
+              <option>Sexto</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Docente Asignado:</label>
+            <select disabled>
+              <option>Seleccionar</option>
+              <option selected>Velazque Padilla Alejandra</option>
+              <option>Roque Salvatierra Maria</option>
+              <option>Omalley Pinacho Jorge</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Capacidad:</label>
+            <input type="number" value="25" disabled>
+          </div>
+        </div>
+
+        <div class="container">
+        <h2>Estudiantes</h2>
+
+        
+
+        <table class="students-table">
+            <thead>
+                <tr>
+                    <th>Acciones</th>
+                    <th>#</th>
+                    <th>Nombre</th>
+                    <th>Apellido Paterno</th>
+                    <th>Apellido Materno</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><button class="btn-eliminar"><img src="../../icons/eliminar.svg" alt="Eliminar"/></button></td>
+                    <td>1</td>
+                    <td>Evelyn Hayde</td>
+                    <td>Giron</td>
+                    <td>Mendez</td>
+                </tr>
+                <tr>
+                    <td><button type="button"  class="btn-eliminar"><img src="../../icons/eliminar.svg" alt="Eliminar"/></button></td>
+                    <td>2</td>
+                    <td>Gilberto</td>
+                    <td>Giron</td>
+                    <td>Mendez</td>
+                </tr>
+                <tr>
+                    <td><button type="button"  class="btn-eliminar"><img src="../../icons/eliminar.svg" alt="Eliminar"/></button></td>
+                    <td>3</td>
+                    <td>Melissa Isabel</td>
+                    <td>Lopez</td>
+                    <td>Giron</td>
+                </tr>
+                <tr>
+                    <td><button type="button"  class="btn-eliminar"><img src="../../icons/eliminar.svg" alt="Eliminar"/></button></td>
+                    <td>4</td>
+                    <td>Sarai</td>
+                    <td>Lopez</td>
+                    <td>Morales</td>
+                </tr>
+                <tr>
+                    <td><button type="button"  class="btn-eliminar"><img src="../../icons/eliminar.svg" alt="Eliminar"/></button></td>
+                    <td>5</td>
+                    <td>Rodrigo Miguel</td>
+                    <td>Luna</td>
+                    <td>Diaz</td>
+                </tr>
+                <tr>
+                    <td><button type="button"  class="btn-eliminar"><img src="../../icons/eliminar.svg" alt="Eliminar"/></button></td>
+                    <td>6</td>
+                    <td>Briana Lineth</td>
+                    <td>Mejia</td>
+                    <td>Giron</td>
+                </tr>
+                <tr>
+                    <td><button type="button"  class="btn-eliminar"><img src="../../icons/eliminar.svg" alt="Eliminar"/></button></td>
+                    <td>7</td>
+                    <td>Jeremias</td>
+                    <td>Mendez</td>
+                    <td>Diaz</td>
+                </tr>
+            </tbody>
+        </table>
+        </div>
+
+        <div class="boton-editar">
+          <button type="button" onclick="window.location.href='guardargrupo.html'" class="btn-editar">
+            <img src="../../icons/editar.svg" alt="Editar" class="btn-icon">
+            Editar
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <script>
+document.querySelector(".back-link").addEventListener("click", function () {
+  window.history.back();
+  });
+</script>
+  </main>
+</body>
+</html>

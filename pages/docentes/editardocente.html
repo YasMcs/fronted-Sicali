@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editar Docente</title>
+  <link rel="stylesheet" href="../../css/editardocente.css">
+  <link rel="stylesheet" href="../../css/navbar.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="left-section">
+      <h1 class="logo">SICALI</h1>
+    </div>
+    <div class="user-info">
+      <div class="text-info">
+        <div class="role">Director</div>
+        <div class="name">Jorge Luis Omalley Pinacho</div>
+      </div>
+      <div class="avatar"><img src="../../img/nino.png" alt=""></div>
+    </div>
+  </header>
+
+    <nav class="sidebar" id="sidebar">
+        <ul class="menu-list">
+            <li class="active"><a href="./docente.html"><img class="icon" src="../../icons/docente.svg" alt=""><span class="text">Docentes</span></a></li>
+            <li><a href="../estudiantes/estudiante.html"><img class="icon" src="../../icons/estudiante.svg" alt=""><span class="text">Estudiantes</span></a></li>
+            <li ><a href="../grupos/grupos.html"><img class="icon" src="../../icons/grupos.svg" alt=""><span class="text">Grupos</span></a></li>
+            <li><a href="../asignaturas/asignatura.html"><img class="icon" src="../../icons/asignatura.svg" alt=""><span class="text">Asignaturas</span></a></li>
+            <li><a href="../estadisticas/Estadisticadirector.html"><img class="icon" src="../../icons/estadisticas.svg" alt=""><span class="text">Estadísticas</span></a></li>
+        </ul>
+    </nav>
+
+  <main class="content">
+    <button type="button" class="back-link">
+      <span class="icon"><img src="../../icons/atrass.svg" alt="Flecha atrás" /></span>
+      <span class="text">Atrás</span>
+    </button>
+
+    <section class="editar-docente">
+      <h2>Docente</h2>
+
+      <form class="form-docente">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nombre:</label>
+            <input type="text" value="alejandra" disabled>
+          </div>
+          <div class="form-group">
+            <label>RFC:</label>
+            <input type="text" value="VETA850621det" disabled>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Apellido Paterno:</label>
+            <input type="text" value="vela" disabled>
+          </div>
+          <div class="form-group">
+            <label>CURP:</label>
+            <input type="text" value="VETA850621MDFLLRA9" disabled>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Apellido Materno:</label>
+            <input type="text" value="torrez" disabled>
+          </div>
+          <div class="form-group">
+            <label>Sexo:</label>
+            <select disabled>
+              <option>Seleccionar</option>
+              <option>Masculino</option>
+              <option selected>Femenino</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Fecha de Nacimiento:</label>
+            <input type="date" value="1985-06-21" disabled>
+          </div>
+          <div class="form-group">
+            <label>Usuario:</label>
+            <input type="text" value="alejandra.vela" disabled>
+          </div>
+          <div class="form-group" style="position: relative;">
+          <label>Contraseña:</label>
+          <input type="password" id="password" value="1sicali" disabled>
+          <button type="button" onclick="togglePassword()" style="position: absolute; right: 10px; top: 32px;">
+            <span class="iconpasswor"><img src="../../icons/visualizar password.svg" alt="Flecha atrás" /></span>
+          </button>
+         </div>
+        </div>
+
+
+
+        <div class="boton-editar">
+          <button type="button" onclick="window.location.href='guardardocente.html'" class="btn-editar">
+            <img src="../../icons/editar.svg" alt="Editar" class="btn-icon">
+            Editar
+          </button>
+        </div>
+      </form>
+    </section>
+ 
+ <script>
+    document.querySelector(".back-link").addEventListener("click", function () {
+    window.history.back();
+    });
+
+    function togglePassword() {
+      const passwordInput = document.getElementById('password');
+      if (passwordInput.type === 'password') {
+    passwordInput.type = 'text';
+  } else {
+    passwordInput.type = 'password';
+  }}
+    </script>
+  </main>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
